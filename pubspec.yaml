@@ -1,0 +1,52 @@
+name: kids_reading_app
+description: 少儿读书识字软件 - 可爱Q版互动学习应用
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 状态管理
+  provider: ^6.1.1
+
+  # 音频播放
+  audioplayers: ^5.2.1
+
+  # 本地存储
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+
+  # 动画效果
+  lottie: ^2.7.0
+  flutter_animate: ^4.3.0
+
+  # UI组件
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  confetti: ^0.7.0
+
+  # 振动反馈
+  vibration: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/
+    - assets/images/
+    - assets/animations/
+
+  # fonts:
+  #   - family: KidFont
+  #     fonts:
+  #       - asset: assets/fonts/kid_font.ttf
